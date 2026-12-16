@@ -117,6 +117,111 @@ a,abbr,acronym,address,applet,b,big,blockquote,body,center,cite,code,dd,del,dfn,
 	.amenities-show {
     display: none;
 }
+	* { box-sizing: border-box; }
+  .mountain-experience {
+    --carousel-gap: 22px;
+    --carousel-speed: 800ms;
+    width: 100%;
+    padding: 64px 0 58px;
+    overflow: hidden;
+    background: transparent;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .mountain-experience__heading {
+    text-align: center;
+    padding: 0 20px;
+    margin: 0 auto 34px;
+  }
+  .mountain-experience__heading h2 {
+    margin: 0 0 13px;
+    color: #222;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 400;
+    line-height: 1.18;
+    letter-spacing: .035em;
+  }
+  .mountain-experience__heading p {
+    margin: 0;
+    color: #555;
+    font-size: 16px;
+    letter-spacing: .04em;
+  }
+  .mountain-carousel {
+    position: relative;
+    width: min(100%, 1440px);
+    margin: 0 auto;
+    padding: 0 66px;
+  }
+  .mountain-carousel__viewport { overflow: hidden; width: 100%; }
+  .mountain-carousel__track {
+    display: flex;
+    align-items: center;
+    gap: var(--carousel-gap);
+    transition: transform var(--carousel-speed) ease-in-out;
+    will-change: transform;
+  }
+  .mountain-carousel__slide {
+    flex: 0 0 calc((100% - (2 * var(--carousel-gap))) / 3);
+    min-width: 0;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: #e8e5df;
+    transform: scale(.91);
+    opacity: .78;
+    transition: transform var(--carousel-speed) ease, opacity var(--carousel-speed) ease;
+  }
+  .mountain-carousel__slide.is-active { transform: scale(1); opacity: 1; }
+  .mountain-carousel__slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .mountain-carousel__arrow {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid rgba(0,0,0,.28);
+    border-radius: 50%;
+    background: rgba(255,255,255,.9);
+    color: #222;
+    font-size: 27px;
+    line-height: 1;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background .2s ease, color .2s ease;
+  }
+  .mountain-carousel__arrow:hover { background: #222; color: #fff; }
+  .mountain-carousel__arrow:focus-visible { outline: 3px solid #8b6d43; outline-offset: 3px; }
+  .mountain-carousel__arrow--prev { left: 12px; }
+  .mountain-carousel__arrow--next { right: 12px; }
+  .mountain-carousel__sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  @media (max-width: 980px) {
+    .mountain-experience { padding: 52px 0; }
+    .mountain-carousel { padding: 0 56px; }
+    .mountain-carousel__slide { flex-basis: calc((100% - var(--carousel-gap)) / 2); }
+  }
+  @media (max-width: 767px) {
+    .mountain-experience { padding: 42px 0; }
+    .mountain-experience__heading { margin-bottom: 25px; }
+    .mountain-experience__heading h2 { font-size: 29px; }
+    .mountain-experience__heading p { font-size: 14px; }
+    .mountain-carousel { padding: 0 48px; }
+    .mountain-carousel__slide { flex-basis: 100%; aspect-ratio: 4 / 3; transform: scale(.96); }
+    .mountain-carousel__arrow { width: 36px; height: 36px; font-size: 23px; }
+    .mountain-carousel__arrow--prev { left: 5px; }
+    .mountain-carousel__arrow--next { right: 5px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mountain-carousel__track, .mountain-carousel__slide { transition-duration: .01ms !important; }
+  }
 
 .amenities-show.is-visible {
     display: flex;
@@ -767,7 +872,35 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
 </div>
 </div>
 </div>
-</div><div class="et_pb_section et_pb_section_4 et_pb_with_background et_section_regular">
+</div>
+
+<section class="mountain-experience" aria-labelledby="mountain-experience-title">
+  <header class="mountain-experience__heading">
+    <h2 id="mountain-experience-title">EXPERIENCE<br>MOUNTAIN LIFE IN COLORADO</h2>
+    <p>Reconnect . Explore . Refresh</p>
+  </header>
+
+  <div class="mountain-carousel" data-autoplay="800" data-speed="800">
+    <button class="mountain-carousel__arrow mountain-carousel__arrow--prev" type="button" aria-label="Previous images">&#8249;</button>
+    <div class="mountain-carousel__viewport">
+      <div class="mountain-carousel__track">
+        <figure class="mountain-carousel__slide"><img src="/images/8d507209-07f9-4c86-9efb-aaca428258ac.jpeg" alt="Mountain retreat scenery" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="/images/062533a5-5c70-4436-971e-12051ac99dd1.jpeg" alt="Colorado cabin and mountain surroundings" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="/images/113c0d97-6628-4621-af85-9a9579e62473.jpeg" alt="Mountain life in Colorado" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="/images/9824775c-a10a-4cc4-9dc8-bb9ec1290d93-1.jpeg" alt="Colorado mountain retreat" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="/images/2bcef6ff-72df-4a1f-a3a0-1c97618bcaa5.jpeg" alt="Scenery around the retreat" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="/images/3eb97f26-6d7d-41a3-a1ec-d741e5916757.jpeg" alt="Mountain getaway view" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="/images/68323a0c-ad70-4453-b55f-8adaf6c35fd6.jpeg" alt="Colorado retreat experience" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="/images/00d6b98b-b813-4604-adb6-8eb13331f31f.jpeg" alt="Mountain scenery" loading="lazy"></figure>
+        <figure class="mountain-carousel__slide"><img src="https://a0.muscache.com/im/pictures/2c327d60-19c9-4392-a5eb-ceb318b748e8.jpg?im_w=1200" alt="Fairplay cabin experience" loading="lazy"></figure>
+      </div>
+    </div>
+    <button class="mountain-carousel__arrow mountain-carousel__arrow--next" type="button" aria-label="Next images">&#8250;</button>
+    <span class="mountain-carousel__sr" aria-live="polite"></span>
+  </div>
+</section>
+	
+<div class="et_pb_section et_pb_section_4 et_pb_with_background et_section_regular">
 <div class="et_pb_row et_pb_row_18">
 <div class="et_pb_column et_pb_column_4_4 et_pb_column_60 et_pb_css_mix_blend_mode_passthrough et-last-child">
 <div class="et_pb_module et_pb_text et_pb_text_60 et_pb_text_align_left et_pb_bg_layout_light">
@@ -1084,5 +1217,106 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
   start();
 })();
 </script>
+<script>
+(() => {
+  const carousel = document.querySelector('.mountain-carousel');
+  if (!carousel) return;
 
+  const viewport = carousel.querySelector('.mountain-carousel__viewport');
+  const track = carousel.querySelector('.mountain-carousel__track');
+  const previous = carousel.querySelector('.mountain-carousel__arrow--prev');
+  const next = carousel.querySelector('.mountain-carousel__arrow--next');
+  const liveRegion = carousel.querySelector('[aria-live]');
+  const originalSlides = Array.from(track.children);
+  const autoplayDelay = Number(carousel.dataset.autoplay) || 800;
+  const transitionSpeed = Number(carousel.dataset.speed) || 800;
+  let index = 0;
+  let visible = getVisibleCount();
+  let timer;
+  let isMoving = false;
+
+  function getVisibleCount() {
+    if (window.matchMedia('(max-width: 767px)').matches) return 1;
+    if (window.matchMedia('(max-width: 980px)').matches) return 2;
+    return 3;
+  }
+
+  const beforeClones = originalSlides.slice(-visible).map(slide => slide.cloneNode(true));
+  const afterClones = originalSlides.slice(0, visible).map(slide => slide.cloneNode(true));
+  beforeClones.forEach(slide => { slide.setAttribute('aria-hidden', 'true'); track.insertBefore(slide, track.firstChild); });
+  afterClones.forEach(slide => { slide.setAttribute('aria-hidden', 'true'); track.appendChild(slide); });
+  index = visible;
+
+  function slideStep() {
+    const first = track.children[0];
+    const styles = getComputedStyle(track);
+    const gap = parseFloat(styles.columnGap || styles.gap) || 0;
+    return first.getBoundingClientRect().width + gap;
+  }
+
+  function update(animate = true) {
+    const step = slideStep();
+    track.style.transitionDuration = animate ? transitionSpeed + 'ms' : '0ms';
+    track.style.transform = `translate3d(${-index * step}px, 0, 0)`;
+    Array.from(track.children).forEach((slide, i) => {
+      slide.classList.toggle('is-active', i === index + Math.floor((visible - 1) / 2));
+    });
+  }
+
+  function move(direction) {
+    if (isMoving) return;
+    isMoving = true;
+    index += direction;
+    update(true);
+    const current = ((index - visible) % originalSlides.length + originalSlides.length) % originalSlides.length + 1;
+    liveRegion.textContent = `Image ${current} of ${originalSlides.length}`;
+  }
+
+  track.addEventListener('transitionend', event => {
+    if (event.target !== track) return;
+    if (index >= originalSlides.length + visible) index = visible;
+    if (index < visible) index = originalSlides.length + visible - 1;
+    update(false);
+    isMoving = false;
+  });
+
+  function startAutoplay() {
+    stopAutoplay();
+    timer = window.setInterval(() => move(1), autoplayDelay);
+  }
+  function stopAutoplay() {
+    if (timer) window.clearInterval(timer);
+    timer = null;
+  }
+
+  previous.addEventListener('click', () => { move(-1); startAutoplay(); });
+  next.addEventListener('click', () => { move(1); startAutoplay(); });
+  carousel.addEventListener('mouseenter', stopAutoplay);
+  carousel.addEventListener('mouseleave', startAutoplay);
+  carousel.addEventListener('focusin', stopAutoplay);
+  carousel.addEventListener('focusout', startAutoplay);
+  document.addEventListener('visibilitychange', () => document.hidden ? stopAutoplay() : startAutoplay());
+
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    window.clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(() => {
+      const nextVisible = getVisibleCount();
+      if (nextVisible !== visible) {
+        visible = nextVisible;
+        index = visible;
+        track.querySelectorAll('[aria-hidden="true"]').forEach(node => node.remove());
+        // Rebuild the seamless loop using the new responsive slide count.
+        originalSlides.forEach(node => { if (!node.parentNode) track.appendChild(node); });
+        originalSlides.slice(-visible).map(node => node.cloneNode(true)).forEach(node => { node.setAttribute('aria-hidden', 'true'); track.insertBefore(node, track.firstChild); });
+        originalSlides.slice(0, visible).map(node => node.cloneNode(true)).forEach(node => { node.setAttribute('aria-hidden', 'true'); track.appendChild(node); });
+        update(false);
+      } else update(false);
+    }, 120);
+  });
+
+  update(false);
+  startAutoplay();
+})();
+</script>
 </html>
