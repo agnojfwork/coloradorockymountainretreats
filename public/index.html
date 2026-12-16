@@ -102,6 +102,13 @@ a,abbr,acronym,address,applet,b,big,blockquote,body,center,cite,code,dd,del,dfn,
   .crmr-slider:focus-visible{outline:3px solid #fff;outline-offset:-5px}
   @media(max-width:767px){.crmr-slider{height:600px;min-height:480px}.crmr-slide{padding:48px 26px}.crmr-title{font-size:30px}.crmr-description{font-size:18px;letter-spacing:.3px}.crmr-arrow{width:36px;height:52px;font-size:30px}.crmr-prev{left:4px}.crmr-next{right:4px}}
   @media(prefers-reduced-motion:reduce){.crmr-slide{transition:none;transform:none}.crmr-button,.crmr-arrow{transition:none}}
+	.amenities-show {
+    display: none;
+}
+
+.amenities-show.is-visible {
+    display: flex;
+}
 </style>
 <link href="https://fonts.googleapis.com/css?family=Oswald:200,300,regular,500,600,700|Open+Sans:300,regular,500,600,700,800,300italic,italic,500italic,600italic,700italic,800italic|Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic|Pacifico:regular&amp;subset=latin,latin-ext&amp;display=swap" id="et-builder-googlefonts-cached-css" media="all" rel="stylesheet"/>
 
@@ -1064,5 +1071,23 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
   showSlide(0);
   start();
 })();
+</script>
+	<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const button = document.querySelector(".amen-btn");
+    const hiddenAmenities = document.querySelectorAll(".amenities-show");
+
+    if (!button || !hiddenAmenities.length) return;
+
+    button.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        hiddenAmenities.forEach(function (row) {
+            row.classList.add("is-visible");
+        });
+
+        button.style.display = "none";
+    });
+});
 </script>
 </html>
