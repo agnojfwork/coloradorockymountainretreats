@@ -1073,21 +1073,16 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
 })();
 </script>
 	<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const button = document.querySelector(".amen-btn");
-    const hiddenAmenities = document.querySelectorAll(".amenities-show");
-
-    if (!button || !hiddenAmenities.length) return;
-
-    button.addEventListener("click", function (event) {
-        event.preventDefault();
-
-        hiddenAmenities.forEach(function (row) {
-            row.classList.add("is-visible");
-        });
-
-        button.style.display = "none";
-    });
+jQuery(document).ready(function(){
+  jQuery(".amen-btn").click(function(){
+	 var text=jQuery('.amen-btn').text();
+	  if(text === "View All Amenities"){
+		jQuery(this).html('View Less Amenities');
+	  } else{
+		jQuery(this).text('View All Amenities');
+	 }
+    jQuery(".amenities-show").toggle();
+  });
 });
 </script>
 </html>
