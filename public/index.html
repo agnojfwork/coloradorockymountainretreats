@@ -24,7 +24,19 @@
 <!-- / Yoast SEO plugin. -->
 <link href="//fonts.googleapis.com" rel="dns-prefetch"/>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-
+<script>
+jQuery(document).ready(function(){
+  jQuery(".amen-btn").click(function(){
+	 var text=jQuery('.amen-btn').text();
+	  if(text === "View All Amenities"){
+		jQuery(this).html('View Less Amenities');
+	  } else{
+		jQuery(this).text('View All Amenities');
+	 }
+    jQuery(".amenities-show").toggle();
+  });
+});
+</script>
 
 
 <style>
@@ -1072,17 +1084,5 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
   start();
 })();
 </script>
-	<script>
-jQuery(document).ready(function(){
-  jQuery(".amen-btn").click(function(){
-	 var text=jQuery('.amen-btn').text();
-	  if(text === "View All Amenities"){
-		jQuery(this).html('View Less Amenities');
-	  } else{
-		jQuery(this).text('View All Amenities');
-	 }
-    jQuery(".amenities-show").toggle();
-  });
-});
-</script>
+
 </html>
