@@ -163,13 +163,13 @@ a,abbr,acronym,address,applet,b,big,blockquote,body,center,cite,code,dd,del,dfn,
     will-change: transform;
   }
   .mountain-carousel__slide {
-    flex: 0 0 calc((100% - (2 * var(--carousel-gap))) / 3);
+	flex: 0 0 calc((100% - (2 * var(--carousel-gap))) / 3);
     min-width: 0;
     overflow: hidden;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 4 / 5;
     background: #e8e5df;
-    transform: scale(.91);
-    opacity: .78;
+    transform: scale(1);
+    opacity: 1;
     transition: transform var(--carousel-speed) ease, opacity var(--carousel-speed) ease;
   }
   .mountain-carousel__slide.is-active { transform: scale(1); opacity: 1; }
