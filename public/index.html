@@ -81,6 +81,27 @@ a,abbr,acronym,address,applet,b,big,blockquote,body,center,cite,code,dd,del,dfn,
 .et_pb_text{word-wrap:break-word}.et_pb_text ol,.et_pb_text ul{padding-bottom:1em}.et_pb_text>:last-child{padding-bottom:0}.et_pb_text_inner{position:relative}
 .et_pb_bg_layout_light.et_pb_module.et_pb_button{color:#2ea3f2}.et_pb_module.et_pb_button{display:inline-block;color:inherit}.et_pb_button_module_wrapper.et_pb_button_alignment_left{text-align:left}.et_pb_button_module_wrapper.et_pb_button_alignment_right{text-align:right}.et_pb_button_module_wrapper.et_pb_button_alignment_center{text-align:center}.et_pb_button_module_wrapper>a{display:inline-block}@media (max-width:980px){.et_pb_button_module_wrapper.et_pb_button_alignment_tablet_left{text-align:left}.et_pb_button_module_wrapper.et_pb_button_alignment_tablet_right{text-align:right}.et_pb_button_module_wrapper.et_pb_button_alignment_tablet_center{text-align:center}}@media (max-width:767px){.et_pb_button_module_wrapper.et_pb_button_alignment_phone_left{text-align:left}.et_pb_button_module_wrapper.et_pb_button_alignment_phone_right{text-align:right}.et_pb_button_module_wrapper.et_pb_button_alignment_phone_center{text-align:center}}
 /*# sourceURL=divi-dynamic-critical-inline-css */
+	 *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif}
+  .crmr-slider{position:relative;width:100%;height:clamp(520px,68vw,760px);min-height:480px;overflow:hidden;background:#222;color:#fff;isolation:isolate}
+  .crmr-slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:60px 24px;text-align:center;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;visibility:hidden;transform:scale(1.015);transition:opacity .9s ease,transform 6s ease,visibility .9s;}
+  .crmr-slide::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.4);z-index:-1}
+  .crmr-slide.is-active{opacity:1;visibility:visible;transform:scale(1)}
+  .crmr-content{width:min(100%,1200px);margin:auto;text-shadow:0 2px 8px rgba(0,0,0,.28)}
+  .crmr-title{margin:0 0 20px;font-size:clamp(34px,4.2vw,56px);line-height:1.12;font-weight:700;color:#fff}
+  .crmr-title a{color:inherit;text-decoration:none}
+  .crmr-description{margin:0 auto 30px;font-size:clamp(18px,2vw,25px);font-weight:300;line-height:1.3;color:#fff}
+  .crmr-button{display:inline-block;padding:13px 30px;border:2px solid #fff;border-radius:2px;color:#fff;text-decoration:none;font-size:16px;line-height:1.2;transition:background .2s,color .2s,border-color .2s;text-shadow:none}
+  .crmr-button:hover,.crmr-button:focus-visible{background:#fff;color:#222;border-color:#fff}
+  .crmr-arrow{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:48px;height:64px;border:0;background:rgba(0,0,0,.18);color:#fff;font-size:38px;line-height:1;cursor:pointer;transition:background .2s}
+  .crmr-arrow:hover,.crmr-arrow:focus-visible{background:rgba(0,0,0,.48)}
+  .crmr-prev{left:12px}.crmr-next{right:12px}
+  .crmr-dots{position:absolute;z-index:3;left:0;right:0;bottom:24px;display:flex;justify-content:center;gap:10px}
+  .crmr-dot{width:11px;height:11px;padding:0;border:1px solid #fff;border-radius:50%;background:transparent;cursor:pointer}
+  .crmr-dot[aria-current="true"]{background:#fff}
+  .crmr-slider:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+  @media(max-width:767px){.crmr-slider{height:600px;min-height:480px}.crmr-slide{padding:48px 26px}.crmr-title{font-size:30px}.crmr-description{font-size:18px;letter-spacing:.3px}.crmr-arrow{width:36px;height:52px;font-size:30px}.crmr-prev{left:4px}.crmr-next{right:4px}}
+  @media(prefers-reduced-motion:reduce){.crmr-slide{transition:none;transform:none}.crmr-button,.crmr-arrow{transition:none}}
 </style>
 <link href="https://fonts.googleapis.com/css?family=Oswald:200,300,regular,500,600,700|Open+Sans:300,regular,500,600,700,800,300italic,italic,500italic,600italic,700italic,800italic|Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic|Pacifico:regular&amp;subset=latin,latin-ext&amp;display=swap" id="et-builder-googlefonts-cached-css" media="all" rel="stylesheet"/>
 
@@ -267,6 +288,24 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
 <article class="post-2 page type-page status-publish hentry" id="post-2">
 <div class="entry-content">
 <div class="et-l et-l--post">
+	<section class="crmr-slider" aria-label="Colorado Rocky Mountain Retreat image slider" aria-roledescription="carousel" tabindex="0">
+  <article class="crmr-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3" style="background-image:url('https://www.coloradorockymountainretreats.com/wp-content/uploads/2023/01/432bfab2-0fbd-40d6-a86f-7d36abaceb95.jpeg')">
+    <div class="crmr-content"><h1 class="crmr-title"><a href="http://book.fairplaycoyotecabin.com/">Colorado Rocky Mountain Retreat</a></h1><p class="crmr-description">Escape to our cabin in the beautiful Rocky Mountains</p><a class="crmr-button" href="http://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener">Book Now</a></div>
+  </article>
+  <article class="crmr-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" style="background-image:url('https://www.coloradorockymountainretreats.com/wp-content/uploads/2023/01/579c323a-a57e-4adc-bcf6-8a052ff6f497-2.jpeg')">
+    <div class="crmr-content"><h2 class="crmr-title"><a href="http://book.fairplaycoyotecabin.com/">Colorado Rocky Mountain Retreat</a></h2><p class="crmr-description">Escape to our cabin in the beautiful Rocky Mountains</p><a class="crmr-button" href="http://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener">Book Now</a></div>
+  </article>
+  <article class="crmr-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" style="background-image:url('https://www.coloradorockymountainretreats.com/wp-content/uploads/2023/01/c8464d4e-2ea2-45e8-bd86-71b425da3e0d-1.jpeg')">
+    <div class="crmr-content"><h2 class="crmr-title"><a href="http://book.fairplaycoyotecabin.com/">Colorado Rocky Mountain Retreat</a></h2><p class="crmr-description">Escape to our cabin in the beautiful Rocky Mountains</p><a class="crmr-button" href="http://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener">Book Now</a></div>
+  </article>
+  <button class="crmr-arrow crmr-prev" type="button" aria-label="Previous slide">&#8249;</button>
+  <button class="crmr-arrow crmr-next" type="button" aria-label="Next slide">&#8250;</button>
+  <div class="crmr-dots" role="group" aria-label="Choose a slide">
+    <button class="crmr-dot" type="button" aria-label="Go to slide 1" aria-current="true"></button>
+    <button class="crmr-dot" type="button" aria-label="Go to slide 2" aria-current="false"></button>
+    <button class="crmr-dot" type="button" aria-label="Go to slide 3" aria-current="false"></button>
+  </div>
+</section>
 <div class="et_builder_inner_content et_pb_gutters3">
 <div class="et_pb_section et_pb_section_0 et_pb_with_background et_pb_fullwidth_section et_section_regular">
 <div class="et_pb_module et_pb_fullwidth_slider_0 et_pb_slider">
@@ -303,7 +342,8 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
 </div>
 </div>
 </div>
-</div><div class="et_pb_section et_pb_section_1 et_section_regular">
+</div>
+<div class="et_pb_section et_pb_section_1 et_section_regular">
 <div class="et_pb_row et_pb_row_0">
 <div class="et_pb_column et_pb_column_4_4 et_pb_column_0 et_pb_css_mix_blend_mode_passthrough et-last-child">
 <div class="et_pb_module et_pb_code et_pb_code_0">
@@ -973,20 +1013,55 @@ html{scroll-behavior:smooth} img{max-width:100%;height:auto} .et_pb_slide:not(.e
 
 <!-- End Google Tag Manager (noscript) -->
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <style id="dtq-et-icons-all">@font-face{font-family:"ETmodules";font-style:normal;font-weight:400;font-display:swap;src:url("https://www.coloradorockymountainretreats.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.woff") format("woff");}</style>
 </body>
+	<script>
+(() => {
+  const slider = document.querySelector('.crmr-slider');
+  const slides = [...slider.querySelectorAll('.crmr-slide')];
+  const dots = [...slider.querySelectorAll('.crmr-dot')];
+  const prev = slider.querySelector('.crmr-prev');
+  const next = slider.querySelector('.crmr-next');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let current = 0;
+  let timer;
+  const delay = 6000;
+
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const active = i === current;
+      slide.classList.toggle('is-active', active);
+      slide.setAttribute('aria-hidden', String(!active));
+      slide.inert = !active;
+      dots[i].setAttribute('aria-current', String(active));
+    });
+  }
+  function stop(){ window.clearInterval(timer); }
+  function start(){
+    stop();
+    if (!reduceMotion && !document.hidden) timer = window.setInterval(() => showSlide(current + 1), delay);
+  }
+  prev.addEventListener('click', () => { showSlide(current - 1); start(); });
+  next.addEventListener('click', () => { showSlide(current + 1); start(); });
+  dots.forEach((dot, i) => dot.addEventListener('click', () => { showSlide(i); start(); }));
+  slider.addEventListener('mouseenter', stop);
+  slider.addEventListener('mouseleave', start);
+  slider.addEventListener('focusin', stop);
+  slider.addEventListener('focusout', e => { if (!slider.contains(e.relatedTarget)) start(); });
+  document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+  slider.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { showSlide(current - 1); start(); }
+    if (e.key === 'ArrowRight') { showSlide(current + 1); start(); }
+  });
+  let touchStartX = 0;
+  slider.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, {passive:true});
+  slider.addEventListener('touchend', e => {
+    const delta = e.changedTouches[0].clientX - touchStartX;
+    if (Math.abs(delta) > 45) { showSlide(current + (delta < 0 ? 1 : -1)); start(); }
+  }, {passive:true});
+  showSlide(0);
+  start();
+})();
+</script>
 </html>
