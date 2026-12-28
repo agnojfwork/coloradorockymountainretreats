@@ -305,40 +305,153 @@
       line-height: 1.2;
       font-weight: 400;
     }
-    @media (min-width: 1600px) {
-      .hero { height: 36.8vw; max-height: 690px; }
-      .hero-title { margin-top: 14.4vw; }
-      .contact-section { height: 26.75vw; }
-      .site-footer { min-height: 16.8vw; }
-    }
+   /* TABLET AND MOBILE NAVIGATION */
+
     @media (max-width: 760px) {
-      .hero { height: 470px; min-height: 430px; }
-      .top-nav { top: 22px; width: 100%; justify-content: center; }
-      .top-nav a { padding: 10px 12px; font-size: 11px; }
-      .top-nav .book-nav { min-width: 90px; padding: 10px 13px; }
-      .hero-title { margin-top: 190px; }
-      .hero-title h1 { font-size: clamp(38px, 9vw, 48px); }
-      .contact-section { height: auto; min-height: 368px; padding: 66px 22px 72px; }
-      .contact-section h2 { font-size: 23px; }
-      .contact-intro { max-width: 540px; font-size: 13px; letter-spacing: 3px; }
-      .contact-details { margin-top: 45px; grid-template-columns: 1fr; row-gap: 30px; }
+
+      .hero {
+        height: 430px;
+        min-height: 400px;
+      }
+
+      .top-nav {
+        top: 20px;
+        width: calc(100% - 32px);
+        max-width: 480px;
+        justify-content: flex-end;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        white-space: normal;
+      }
+
+      /* Show hamburger */
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      /* Hide navigation links initially */
+
+      .top-nav > a {
+        display: none;
+        width: 100%;
+        padding: 14px 16px;
+        text-align: center;
+        font-size: 12px;
+        background: #3b3b3b;
+        border-top: 1px solid rgba(255,255,255,.12);
+      }
+
+      /* Show links when menu is opened */
+
+      .top-nav.is-open {
+        padding: 8px;
+        background: rgba(59,59,59,.98);
+        box-shadow: 0 5px 15px rgba(0,0,0,.2);
+      }
+
+      .top-nav.is-open > a {
+        display: block;
+      }
+
+      .top-nav.is-open .book-nav {
+        min-width: 0;
+        width: 100%;
+        margin-top: 4px;
+        padding: 14px 16px;
+        background: var(--red);
+      }
+
+      /* Adjust hero title when menu is open */
+
+      .hero.menu-open .hero-title {
+        margin-top: 280px;
+      }
+
+      .hero-title {
+        margin-top: 174px;
+      }
+
+      .hero-title h1 {
+        font-size: clamp(38px, 9vw, 48px);
+      }
+
+      .about-section {
+        min-height: 0;
+        padding: 60px 20px 65px;
+      }
+
+      .about-section h2 {
+        font-size: 25px;
+      }
+
+      .about-subtitle {
+        font-size: 13px;
+        letter-spacing: 3px;
+      }
+
+      .host-profile {
+        margin-top: 38px;
+      }
+
+      .host-profile img {
+        width: min(313px, 85vw);
+        height: auto;
+        aspect-ratio: 1 / 1;
+      }
+
+      /* RESPONSIVE FOOTER */
+
       .site-footer {
         min-height: 0;
-        padding: 30px 20px 52px;
+        padding: 28px 20px 50px;
         grid-template-columns: 1fr;
         justify-items: center;
-        gap: 25px;
+        gap: 24px;
       }
-      .host { justify-self: center; }
-      .footer-nav { padding-top: 0; flex-wrap: wrap; gap: 17px; }
-      .social { justify-self: center; padding-top: 0; }
-      .copyright { bottom: 16px; padding: 0 12px; font-size: 9px; }
+
+      .footer-host {
+        justify-self: center;
+      }
+
+      .footer-nav {
+        padding-top: 0;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .social {
+        justify-self: center;
+        padding-top: 0;
+      }
+
+      .copyright {
+        bottom: 14px;
+        padding: 0 12px;
+        font-size: 8px;
+      }
     }
+
     @media (max-width: 390px) {
-      .top-nav a { padding-left: 8px; padding-right: 8px; font-size: 10px; }
-      .top-nav .book-nav { min-width: 80px; }
-      .contact-intro { letter-spacing: 2px; }
+
+      .about-subtitle {
+        letter-spacing: 2px;
+      }
+
     }
+
+    /* REDUCED MOTION */
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .menu-toggle span {
+        transition: none;
+      }
+    }
+
   </style>
 </head>
 <body>
