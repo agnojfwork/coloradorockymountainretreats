@@ -19,7 +19,7 @@
     :root{--red:#e3261c;--footer:#3b3b3b;--ink:#111}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+    body{margin:0;background:#fff;color:var(--ink);font-family:"Open Sans Local", "Open Sans", Arial, sans-serif;-webkit-font-smoothing:antialiased}
     a{color:inherit}
     .hero{height:450px;min-height:420px;position:relative;display:flex;justify-content:center;align-items:flex-start;overflow:hidden;background:#333;color:#fff}
     .hero:before{content:"";position:absolute;inset:0;background:url("https://www.coloradorockymountainretreats.com/assets/images/c8464d4e-2ea2-45e8-bd86-71b425da3e0d.jpeg") center 49%/cover no-repeat}
@@ -39,18 +39,18 @@
     .host-profile img{display:block;width:313px;height:314px;max-width:85vw;object-fit:cover;object-position:center 35%}
     .host-profile h3{margin:17px 0 6px;font-size:16px;line-height:1.3;font-weight:700}
     .host-profile p{margin:0;color:#666;font-size:12px;line-height:1.4}
-    .site-footer{min-height:222px;padding:18px 6.5% 42px;background:var(--footer);color:#fff;display:grid;grid-template-columns:1fr 1.6fr 1fr;align-items:start;position:relative}
-    .footer-host{width:250px;max-width:100%;justify-self:start;text-align:center}
+    .site-footer{align-items: start;position: relative;display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));gap: 60px 3%;padding: 28px 5% 2px;color: #fff;background: #3d3d3d;text-align: center;}
+    .footer-host{width:100%;max-width:100%;justify-self:start;text-align:center}
     .footer-host img{display:block;width:68px;height:68px;margin:0 auto 14px;border:3px solid #fff;border-radius:50%;object-fit:cover;object-position:center 32%}
-    .footer-host .name{margin:0 0 14px;font-size:9px;line-height:1.2;font-weight:700}
-    .footer-host .location{margin:0;font-size:9px;line-height:1.3}
+    .footer-host .name{margin:0 0 14px;font-size:14px;line-height:1.2;font-weight:700}
+    .footer-host .location{margin:0;font-size:14px;line-height:1.3}
     .footer-nav{padding-top:26px;display:flex;justify-content:center;align-items:center;gap:16px;white-space:nowrap}
-    .footer-nav a{color:#fff;text-decoration:none;font-size:9px;line-height:1;font-weight:600}
+    .footer-nav a{color:#fff;text-decoration:none;font-size:14px;line-height:1;font-weight:600}
     .footer-nav a:hover,.instagram-link:hover{text-decoration:underline}
-    .social{width:190px;justify-self:end;padding-top:13px;text-align:center}
-    .social h2{margin:0 0 15px;font-family:"Brush Script MT","Segoe Script",cursive;font-size:18px;line-height:1.1;font-weight:700;font-style:italic}
-    .social-button{display:inline-block;padding:7px 10px;background:#df1648;color:#fff;text-decoration:none;font-size:11px;line-height:1.2}
-    .copyright{position:absolute;left:0;right:0;bottom:12px;margin:0;text-align:center;color:#fff;font-size:9px;line-height:1.2}
+    .social{width:100%;justify-self:end;padding-top:13px;text-align:center}
+    .social h2{margin:0 0 15px;font-family:"Brush Script MT","Segoe Script",cursive;font-size:30px;line-height:1.1;font-weight:700;font-style:italic}
+    .social-button{display:inline-block;padding:8px 14px;background:#df1648;color:#fff;text-decoration:none;font-size:17px;line-height:1.2}
+    .copyright{position:absolute;left:0;right:0;bottom:12px;margin:0;text-align:center;color:#fff;font-size:14px;line-height:1.2}
     @media(max-width:760px){
       .hero{height:430px;min-height:400px}
       .top-nav{top:20px;width:100%;justify-content:center}
@@ -70,7 +70,7 @@
       .copyright{bottom:14px;padding:0 12px;font-size:8px}
     }
     @media(max-width:390px){
-      .top-nav a{padding-left:8px;padding-right:8px;font-size:9px}
+      .top-nav a{padding-left:8px;padding-right:8px;font-size:14px}
       .top-nav .book-nav{min-width:76px}
       .about-subtitle{letter-spacing:2px}
     }
