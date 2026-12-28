@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -5,8 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#3b3b3b">
   <meta name="description" content="Learn about Colorado Mountain Retreat and host Jessica Orth.">
+
   <title>About - Colorado Rocky Mountain Retreats</title>
+
   <link rel="canonical" href="https://www.coloradorockymountainretreats.com/about/">
+
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About - Colorado Rocky Mountain Retreats">
@@ -15,111 +19,687 @@
   <meta property="og:site_name" content="Colorado Rocky Mountain Retreats">
   <meta property="og:image" content="https://www.coloradorockymountainretreats.com/assets/images/c8464d4e-2ea2-45e8-bd86-71b425da3e0d.jpeg">
   <meta name="twitter:card" content="summary_large_image">
+
   <style>
-    :root{--red:#e3261c;--footer:#3b3b3b;--ink:#111}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:#fff;color:var(--ink);font-family:"Open Sans Local", "Open Sans", Arial, sans-serif;-webkit-font-smoothing:antialiased}
-    a{color:inherit}
-    .hero{height:450px;min-height:420px;position:relative;display:flex;justify-content:center;align-items:flex-start;overflow:hidden;background:#333;color:#fff}
-    .hero:before{content:"";position:absolute;inset:0;background:url("https://www.coloradorockymountainretreats.com/assets/images/c8464d4e-2ea2-45e8-bd86-71b425da3e0d.jpeg") center 49%/cover no-repeat}
-    .hero:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.48)}
-    .top-nav{position:absolute;z-index:2;top:33px;left:50%;transform:translateX(-50%);display:flex;align-items:center;white-space:nowrap}
-    .top-nav a{padding:10px 26px;color:#fff;text-decoration:none;font-size:11px;line-height:1;font-weight:700;letter-spacing:.25px}
-    .top-nav a:hover{text-decoration:underline;text-underline-offset:5px}
-    .top-nav .book-nav{min-width:106px;padding:10px 24px;text-align:center;background:var(--red)}
-    .top-nav .book-nav:hover,.book-button:hover,.social-button:hover{background:#bd1d16}
-    .hero-title{position:relative;z-index:1;text-align:center;margin-top:173px}
-    .hero-title h1{margin:0 0 16px;color:#fff;font-family:Georgia,"Times New Roman",serif;font-size:50px;line-height:1.12;font-weight:700;letter-spacing:-1.5px}
-    .book-button{height:33px;min-width:88px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;text-decoration:none;font-size:13px}
-    .about-section{min-height:627px;padding:70px 20px 70px;text-align:center;background:#fff}
-    .about-section h2{margin:0 0 10px;font-family:Georgia,"Times New Roman",serif;font-size:24px;line-height:1.3;font-weight:700;letter-spacing:-.55px}
-    .about-subtitle{margin:0;color:#292929;font-size:16px;line-height:1.4;font-weight:500;letter-spacing:5px}
-    .host-profile{margin:47px auto 0;display:flex;align-items:center;flex-direction:column}
-    .host-profile img{display:block;width:313px;height:314px;max-width:85vw;object-fit:cover;object-position:center 35%}
-    .host-profile h3{margin:17px 0 6px;font-size:16px;line-height:1.3;font-weight:700}
-    .host-profile p{margin:0;color:#666;font-size:12px;line-height:1.4}
-    .site-footer{align-items: start;position: relative;display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));gap: 60px 3%;padding: 28px 5% 2px;color: #fff;background: #3d3d3d;text-align: center;}
-    .footer-host{width:100%;max-width:100%;justify-self:start;text-align:center}
-    .footer-host img{display:block;width:108px;height:108px;margin:0 auto 14px;border:3px solid #fff;border-radius:50%;object-fit:cover;object-position:center 32%}
-    .footer-host .name{margin:0 0 14px;font-size:14px;line-height:1.2;font-weight:700}
-    .footer-host .location{margin:0;font-size:14px;line-height:1.3}
-    .footer-nav{padding-top:26px;display:flex;justify-content:center;align-items:center;gap:16px;white-space:nowrap}
-    .footer-nav a{color:#fff;text-decoration:none;font-size:14px;line-height:1;font-weight:600}
-    .footer-nav a:hover,.instagram-link:hover{text-decoration:underline}
-    .social{width:100%;justify-self:end;padding-top:13px;text-align:center}
-    .social h2{margin:0 0 15px;font-family:"Brush Script MT","Segoe Script",cursive;font-size:30px;line-height:1.1;font-weight:700;font-style:italic}
-    .social-button{display:inline-block;padding:8px 14px;background:#df1648;color:#fff;text-decoration:none;font-size:17px;line-height:1.2}
-    .copyright{position:absolute;left:0;right:0;bottom:12px;margin:0;text-align:center;color:#fff;font-size:14px;line-height:1.2}
-    @media(max-width:760px){
-      .hero{height:430px;min-height:400px}
-      .top-nav{top:20px;width:100%;justify-content:center}
-      .top-nav a{padding:10px 12px;font-size:10px}
-      .top-nav .book-nav{min-width:86px;padding:10px 12px}
-      .hero-title{margin-top:174px}
-      .hero-title h1{font-size:clamp(38px,9vw,48px)}
-      .about-section{min-height:0;padding:60px 20px 65px}
-      .about-section h2{font-size:22px}
-      .about-subtitle{font-size:13px;letter-spacing:3px}
-      .host-profile{margin-top:38px}
-      .host-profile img{width:min(313px,85vw);height:auto;aspect-ratio:1/1}
-      .site-footer{min-height:0;padding:28px 20px 50px;grid-template-columns:1fr;justify-items:center;gap:24px}
-      .footer-host{justify-self:center}
-      .footer-nav{padding-top:0;flex-wrap:wrap;gap:16px}
-      .social{justify-self:center;padding-top:0}
-      .copyright{bottom:14px;padding:0 12px;font-size:8px}
+    :root {
+      --red: #e3261c;
+      --footer: #3b3b3b;
+      --ink: #111;
     }
-    @media(max-width:390px){
-      .top-nav a{padding-left:8px;padding-right:8px;font-size:14px}
-      .top-nav .book-nav{min-width:76px}
-      .about-subtitle{letter-spacing:2px}
+
+    * {
+      box-sizing: border-box;
     }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: "Open Sans Local", "Open Sans", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* HERO */
+
+    .hero {
+      height: 450px;
+      min-height: 420px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      overflow: hidden;
+      background: #333;
+      color: #fff;
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url("https://www.coloradorockymountainretreats.com/assets/images/c8464d4e-2ea2-45e8-bd86-71b425da3e0d.jpeg") center 49%/cover no-repeat;
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,.48);
+    }
+
+    /* DESKTOP NAVIGATION */
+
+    .top-nav {
+      position: absolute;
+      z-index: 5;
+      top: 33px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+
+    .top-nav a {
+      padding: 10px 26px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 11px;
+      line-height: 1;
+      font-weight: 700;
+      letter-spacing: .25px;
+    }
+
+    .top-nav a:hover {
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+
+    .top-nav .book-nav {
+      min-width: 106px;
+      padding: 10px 24px;
+      text-align: center;
+      background: var(--red);
+    }
+
+    .top-nav .book-nav:hover,
+    .book-button:hover,
+    .social-button:hover {
+      background: #bd1d16;
+    }
+
+    /* HAMBURGER BUTTON */
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 40px;
+      padding: 9px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--red);
+      cursor: pointer;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      margin-left: auto;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 21px;
+      height: 2px;
+      background: #fff;
+      transition: transform .25s ease, opacity .2s ease;
+    }
+
+    /* HAMBURGER TO X ANIMATION */
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* HERO TITLE */
+
+    .hero-title {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      margin-top: 173px;
+    }
+
+    .hero-title h1 {
+      margin: 0 0 16px;
+      color: #fff;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 50px;
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+    }
+
+    .book-button {
+      height: 33px;
+      min-width: 88px;
+      padding: 0 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    /* ABOUT SECTION */
+
+    .about-section {
+      min-height: 627px;
+      padding: 70px 20px;
+      text-align: center;
+      background: #fff;
+    }
+
+    .about-section h2 {
+      margin: 0 0 10px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: -.55px;
+    }
+
+    .about-subtitle {
+      margin: 0;
+      color: #292929;
+      font-size: 16px;
+      line-height: 1.4;
+      font-weight: 500;
+      letter-spacing: 5px;
+    }
+
+    .host-profile {
+      margin: 47px auto 0;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .host-profile img {
+      display: block;
+      width: 313px;
+      height: 314px;
+      max-width: 85vw;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    .host-profile h3 {
+      margin: 17px 0 6px;
+      font-size: 16px;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    .host-profile p {
+      margin: 0;
+      color: #666;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    /* FOOTER */
+
+    .site-footer {
+      align-items: start;
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 60px 3%;
+      padding: 28px 5% 2px;
+      color: #fff;
+      background: #3d3d3d;
+      text-align: center;
+    }
+
+    .footer-host {
+      width: 100%;
+      max-width: 100%;
+      justify-self: start;
+      text-align: center;
+    }
+
+    .footer-host img {
+      display: block;
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 14px;
+      border: 3px solid #fff;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 32%;
+    }
+
+    .footer-host .name {
+      margin: 0 0 14px;
+      font-size: 14px;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .footer-host .location {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.3;
+    }
+
+    .footer-nav {
+      padding-top: 26px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      white-space: nowrap;
+    }
+
+    .footer-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      line-height: 1;
+      font-weight: 600;
+    }
+
+    .footer-nav a:hover,
+    .instagram-link:hover {
+      text-decoration: underline;
+    }
+
+    .social {
+      width: 100%;
+      justify-self: end;
+      padding-top: 13px;
+      text-align: center;
+    }
+
+    .social h2 {
+      margin: 0 0 15px;
+      font-family: "Brush Script MT", "Segoe Script", cursive;
+      font-size: 30px;
+      line-height: 1.1;
+      font-weight: 700;
+      font-style: italic;
+    }
+
+    .social-button {
+      display: inline-block;
+      padding: 8px 14px;
+      background: #df1648;
+      color: #fff;
+      text-decoration: none;
+      font-size: 17px;
+      line-height: 1.2;
+    }
+
+    .copyright {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 12px;
+      margin: 0;
+      text-align: center;
+      color: #fff;
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    /* TABLET AND MOBILE NAVIGATION */
+
+    @media (max-width: 760px) {
+
+      .hero {
+        height: 430px;
+        min-height: 400px;
+      }
+
+      .top-nav {
+        top: 20px;
+        width: calc(100% - 32px);
+        max-width: 480px;
+        justify-content: flex-end;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        white-space: normal;
+      }
+
+      /* Show hamburger */
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      /* Hide navigation links initially */
+
+      .top-nav > a {
+        display: none;
+        width: 100%;
+        padding: 14px 16px;
+        text-align: center;
+        font-size: 12px;
+        background: #3b3b3b;
+        border-top: 1px solid rgba(255,255,255,.12);
+      }
+
+      /* Show links when menu is opened */
+
+      .top-nav.is-open {
+        padding: 8px;
+        background: rgba(59,59,59,.98);
+        box-shadow: 0 5px 15px rgba(0,0,0,.2);
+      }
+
+      .top-nav.is-open > a {
+        display: block;
+      }
+
+      .top-nav.is-open .book-nav {
+        min-width: 0;
+        width: 100%;
+        margin-top: 4px;
+        padding: 14px 16px;
+        background: var(--red);
+      }
+
+      /* Adjust hero title when menu is open */
+
+      .hero.menu-open .hero-title {
+        margin-top: 280px;
+      }
+
+      .hero-title {
+        margin-top: 174px;
+      }
+
+      .hero-title h1 {
+        font-size: clamp(38px, 9vw, 48px);
+      }
+
+      .about-section {
+        min-height: 0;
+        padding: 60px 20px 65px;
+      }
+
+      .about-section h2 {
+        font-size: 22px;
+      }
+
+      .about-subtitle {
+        font-size: 13px;
+        letter-spacing: 3px;
+      }
+
+      .host-profile {
+        margin-top: 38px;
+      }
+
+      .host-profile img {
+        width: min(313px, 85vw);
+        height: auto;
+        aspect-ratio: 1 / 1;
+      }
+
+      /* RESPONSIVE FOOTER */
+
+      .site-footer {
+        min-height: 0;
+        padding: 28px 20px 50px;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 24px;
+      }
+
+      .footer-host {
+        justify-self: center;
+      }
+
+      .footer-nav {
+        padding-top: 0;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .social {
+        justify-self: center;
+        padding-top: 0;
+      }
+
+      .copyright {
+        bottom: 14px;
+        padding: 0 12px;
+        font-size: 8px;
+      }
+    }
+
+    @media (max-width: 390px) {
+
+      .about-subtitle {
+        letter-spacing: 2px;
+      }
+
+    }
+
+    /* REDUCED MOTION */
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .menu-toggle span {
+        transition: none;
+      }
+    }
+
   </style>
 </head>
+
 <body>
+
   <header class="hero">
-    <nav class="top-nav" aria-label="Main navigation">
+
+    <!-- MAIN NAVIGATION -->
+
+    <nav class="top-nav" id="primary-navigation" aria-label="Main navigation">
+
+      <!-- MOBILE MENU BUTTON -->
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- NAVIGATION LINKS -->
+
       <a href="/">Home</a>
+
       <a href="/about/" aria-current="page">About</a>
+
       <a href="/contact/">Contact Us</a>
-      <a class="book-nav" href="https://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener noreferrer">Book Now</a>
+
+      <a
+        class="book-nav"
+        href="https://book.fairplaycoyotecabin.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Book Now</a>
+
     </nav>
+
     <div class="hero-title">
       <h1>About Us</h1>
-      <a class="book-button" href="https://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener noreferrer">Book Now</a>
+
+      <a
+        class="book-button"
+        href="https://book.fairplaycoyotecabin.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Book Now</a>
     </div>
+
   </header>
 
   <main>
+
     <section class="about-section" aria-labelledby="about-heading">
+
       <h2 id="about-heading">About Colorado Mountain Retreat</h2>
+
       <p class="about-subtitle">Additional Content here!</p>
+
       <div class="host-profile">
-        <img src="https://www.coloradorockymountainretreats.com/assets/images/71fafd42-8f81-44ee-9100-64fe7c233831.jpeg" alt="Jessica Orth" width="313" height="314">
+
+        <img
+          src="https://www.coloradorockymountainretreats.com/assets/images/71fafd42-8f81-44ee-9100-64fe7c233831.jpeg"
+          alt="Jessica Orth"
+          width="313"
+          height="314"
+        >
+
         <h3>Jessica Orth</h3>
+
         <p>Host</p>
+
       </div>
+
     </section>
+
   </main>
 
   <footer class="site-footer">
+
     <div class="footer-host">
-      <img src="https://www.coloradorockymountainretreats.com/assets/images/71fafd42-8f81-44ee-9100-64fe7c233831.jpeg" alt="Jessica Orth" width="68" height="68" loading="lazy">
+
+      <img
+        src="https://www.coloradorockymountainretreats.com/assets/images/71fafd42-8f81-44ee-9100-64fe7c233831.jpeg"
+        alt="Jessica Orth"
+        width="68"
+        height="68"
+        loading="lazy"
+      >
+
       <p class="name">Jessica Orth</p>
+
       <p class="location">Fairplay, Colorado, United States</p>
+
     </div>
+
     <nav class="footer-nav" aria-label="Footer navigation">
+
       <a href="/">Home</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact Us</a>
-      <a href="https://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener noreferrer">Book Now</a>
+
+      <a
+        href="https://book.fairplaycoyotecabin.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Book Now</a>
+
     </nav>
+
     <div class="social">
+
       <h2>Connect With Us</h2>
-      <a class="social-button" href="https://www.instagram.com/fairplaycoyotecabin/" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
+
+      <a
+        class="social-button"
+        href="https://www.instagram.com/fairplaycoyotecabin/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Follow on Instagram</a>
+
     </div>
-    <p></p>
-    <p class="copyright">©Copyright 2022&nbsp; Colorado Rocky Mountain Retreats. All rights reserved.</p>
+
+    <p class="copyright">
+      ©Copyright 2022&nbsp; Colorado Rocky Mountain Retreats. All rights reserved.
+    </p>
+
   </footer>
+
+  <!-- MOBILE MENU SCRIPT -->
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const menuToggle = document.querySelector(".menu-toggle");
+      const mainNav = document.querySelector(".top-nav");
+      const hero = document.querySelector(".hero");
+
+      function closeMenu() {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
+
+        mainNav.classList.remove("is-open");
+        hero.classList.remove("menu-open");
+      }
+
+      function openMenu() {
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close menu");
+
+        mainNav.classList.add("is-open");
+        hero.classList.add("menu-open");
+      }
+
+      menuToggle.addEventListener("click", function () {
+
+        const isOpen =
+          menuToggle.getAttribute("aria-expanded") === "true";
+
+        if (isOpen) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+
+      });
+
+      /* Close menu after selecting a navigation link */
+
+      mainNav.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+          closeMenu();
+        });
+
+      });
+
+      /* Close menu with Escape key */
+
+      document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+          closeMenu();
+        }
+
+      });
+
+      /* Reset menu when returning to desktop */
+
+      window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 760) {
+          closeMenu();
+        }
+
+      });
+
+    });
+  </script>
+
 </body>
 </html>
