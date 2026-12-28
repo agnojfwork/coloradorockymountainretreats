@@ -65,21 +65,83 @@
       gap: 0;
       white-space: nowrap;
     }
+    .top-nav {
+      position: absolute;
+      z-index: 5;
+      top: 33px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+
     .top-nav a {
+      padding: 10px 40px;
       color: #fff;
       text-decoration: none;
-      font-size: 12px;
+      font-size: 16px;
       line-height: 1;
       font-weight: 700;
-      letter-spacing: .35px;
-      padding: 11px 29px;
+      letter-spacing: .25px;
     }
-    .top-nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+    .top-nav a:hover {
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+
     .top-nav .book-nav {
-      background: var(--red);
-      padding: 11px 29px;
-      min-width: 120px;
+      min-width: 106px;
+      padding: 10px 24px;
       text-align: center;
+      background: var(--red);
+    }
+
+    .top-nav .book-nav:hover,
+    .book-button:hover,
+    .social-button:hover {
+      background: #bd1d16;
+    }
+
+    /* HAMBURGER BUTTON */
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 40px;
+      padding: 9px;
+      border: 0;
+      border-radius: 2px;
+      background: var(--red);
+      cursor: pointer;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      margin-left: auto;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 21px;
+      height: 2px;
+      background: #fff;
+      transition: transform .25s ease, opacity .2s ease;
+    }
+
+    /* HAMBURGER TO X ANIMATION */
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
     }
     .hero-title {
       z-index: 1;
@@ -285,15 +347,50 @@
 </head>
 <body>
   <header class="hero">
-    <nav class="top-nav" aria-label="Main navigation">
+    <!-- MAIN NAVIGATION -->
+
+    <nav class="top-nav" id="primary-navigation" aria-label="Main navigation">
+
+      <!-- MOBILE MENU BUTTON -->
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- NAVIGATION LINKS -->
+
       <a href="/">Home</a>
-      <a href="/about/">About</a>
-      <a href="/contact/" aria-current="page">Contact Us</a>
-      <a class="book-nav" href="https://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener noreferrer">Book Now</a>
+
+      <a href="/about/" aria-current="page">About</a>
+
+      <a href="/contact/">Contact Us</a>
+
+      <a
+        class="book-nav"
+        href="https://book.fairplaycoyotecabin.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Book Now</a>
+
     </nav>
+
     <div class="hero-title">
-      <h1>Contact Us</h1>
-      <a class="book-button" href="https://book.fairplaycoyotecabin.com/" target="_blank" rel="noopener noreferrer">Book Now</a>
+      <h1>About Us</h1>
+
+      <a
+        class="book-button"
+        href="https://book.fairplaycoyotecabin.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Book Now</a>
     </div>
   </header>
 
@@ -332,5 +429,75 @@
     </div>
     <p class="copyright">©Copyright 2022&nbsp; Colorado Rocky Mountain Retreats. All rights reserved.</p>
   </footer>
+  <!-- MOBILE MENU SCRIPT -->
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const menuToggle = document.querySelector(".menu-toggle");
+      const mainNav = document.querySelector(".top-nav");
+      const hero = document.querySelector(".hero");
+
+      function closeMenu() {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
+
+        mainNav.classList.remove("is-open");
+        hero.classList.remove("menu-open");
+      }
+
+      function openMenu() {
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close menu");
+
+        mainNav.classList.add("is-open");
+        hero.classList.add("menu-open");
+      }
+
+      menuToggle.addEventListener("click", function () {
+
+        const isOpen =
+          menuToggle.getAttribute("aria-expanded") === "true";
+
+        if (isOpen) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+
+      });
+
+      /* Close menu after selecting a navigation link */
+
+      mainNav.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+          closeMenu();
+        });
+
+      });
+
+      /* Close menu with Escape key */
+
+      document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+          closeMenu();
+        }
+
+      });
+
+      /* Reset menu when returning to desktop */
+
+      window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 760) {
+          closeMenu();
+        }
+
+      });
+
+    });
+  </script>
 </body>
 </html>
